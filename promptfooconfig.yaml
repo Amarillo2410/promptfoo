@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: "Getting started"
+
+env:
+  GEMINI_API_KEY: AIzaSyC9_ejsmzYnWlfVbJxjFfiz30c52I5flOA
+
+prompts:
+  - "../prompt-corregidos.txt"
+
+providers:
+  - google:gemini-2.5-pro
+
+tests:
+  - vars:
+      input: "Hello world"
+      language: "French"
+
+  - vars:
+      input: "Where is the library?"
+      language: "Spanish"
+  - vars:
+      input: "How are you?"
+      language: "German"
+
+  - vars:
+      input: "Good morning"
+      language: "Italian"
