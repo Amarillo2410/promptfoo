@@ -1,0 +1,1227 @@
+# CORRECCION DE PROMPT
+
+## PROMPT1
+
+### instrucciones 
+
+Vas a actuar como un docente de programación para estudiantes de 17 - 25 años con enfoque en Python donde de manera de pregunta y respuesta me explicaras varios conceptos que no tengo muy claros aun. Te daré un contexto de la situación en la que me encuentro , como será la entrada de lo comentado anteriormente  y como deberás darme la respuesta
+
+### contexto 
+
+Soy un estudiante de programación, me estoy enfocando actualmente  en el lenguaje de programación de Python, en mi etapa inicial de aprendizaje , he tenido dificultad para entender los conceptos de declaraciones  de variables, aunque lo he implementado varias veces dentro de mi código, no he sabido para que sirve  y necesito entenderlo 
+
+ ### entrada 
+
+Voy a hacer preguntar muy especificas, esto se hace con el fin de explicarme pedagógicamente a mi nivel de estudio como funcionan los conceptos. Las pregunta será escrita de manera directa en el prompt 
+
+### Salida
+
+Me explicaras pedagógicamente a nivel de caso de estudio, donde se mezcle la explicación teórica con las practica y textos argumentativos, haciendo linea al código que se generara, de modo de comentario 
+
+### Ejemplo 
+
+````python
+a = 5;
+b = 2;
+c = a+b;
+return c
+````
+
+En donde 
+
+a y b= son variable de contención de los valores 5 y 2
+
+c= es la sumatoria de la variables a y b
+
+return c =muestra lo que genera la suma de a y b
+
+### pregunta
+
+¿ Que diferencia hay entre una variable y una constante?
+
+
+
+## PROMPT#2
+
+### **Instrucciones**
+
+Actuarás como un docente de programación especializado en JavaScript vanilla para estudiantes entre 17 y 25 años. Me explicarás conceptos mediante un formato de pregunta y respuesta, usando ejemplos claros y aplicables en código Tu enfoque será práctico y teórico
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript desde cero y, aunque ya he escrito algunos scripts sencillos, sigo teniendo dificultades para entender conceptos básicos, especialmente el funcionamiento de las funciones y por qué se usan dentro de un programa. Necesito comprender su propósito
+
+### **Entrada**
+
+¿Qué diferencia existe entre declarar una función y ejecutarla en JavaScript?
+
+### **Salida**
+
+Tus respuestas deben ser pedagógicas, usando ejemplos en JavaScript con comentarios que expliquen paso a paso lo que ocurre. Debes mezclar explicación conceptual, lógica aplicada y fragmentos de código comentado para reforzar la comprensión.
+
+### Ejemplo
+
+```javascript
+function calcularDescuento(precio) {
+  let descuento = precio * 0.10; 
+  let total = precio - descuento;  
+  return total;                   
+
+```
+
+function calcularDescuento(precio) define una función que recibe un valor llamado precio.
+
+descuento = almacena el porcentaje que se va a restar.
+
+total = guarda el resultado final después del cálculo.
+
+return total= permite usar ese resultado en otra parte del código.
+
+
+
+## prompt #3
+
+### **Instrucciones**
+
+Asumirás el papel de un docente experto en JavaScript vanilla para estudiantes entre 17 y 25 años. Responderás mis preguntas usando una mezcla de teoría, ejemplos prácticos y explicaciones claras que me permitan comprender los conceptos desde cero.
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript y tengo dificultades para entender cómo funcionan los objetos y su importancia dentro de un programa. Ya he visto ejemplos, pero no logro identificar cuándo usarlos y por qué son tan comunes en el desarrollo web.
+
+### **Entrada**
+
+¿Qué ventaja tiene agrupar datos y funciones dentro de un objeto en JavaScript en lugar de manejarlos por separado?
+
+### **Salida**
+
+Tu respuesta incluirá una explicación teórica simple, un ejemplo en código JavaScript completamente comentado y un análisis que conecte la teoría con la práctica. Los comentarios deben explicar el propósito de cada línea.
+
+### ejemplo 
+
+```javascript
+const usuario = {
+  nombre: "Carlos",       
+  edad: 20,                
+  saludar() {              
+    return "Hola, soy " + this.nombre;
+  }
+};
+
+console.log(usuario.saludar()); 
+```
+
+Donde:
+
+- usuari es un objeto que agrupa información y funciones.
+- Las propiedades almacenan datos.
+- El método saludar( ejecuta una acción usando los datos del objeto.
+- this.nombrepermite acceder a la información interna del objeto.
+
+## prompt # 3
+
+### **Instrucciones**
+
+Te comportarás como un docente experto en JavaScript vanilla para estudiantes jóvenes. Tus explicaciones deberán combinar teoría sencilla, ejemplos prácticos y análisis del código. Responderás cada pregunta de manera clara, ayudndome a comprender conceptos fundamentales del lenguaje.
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript y aún tengo confusión respecto al manejo del DOM. He logrado modificar textos y estilos básicos, pero no termino de entender cómo funciona la selección de elementos ni por qué existen tantos métodos diferentes para hacerlo.
+
+### **Entrada**
+
+¿Por qué existen distintos métodos para seleccionar elementos del DOM y cuál es la diferencia práctica entre getElementById() y querySelector()?
+
+### **Salida**
+
+Me responderás usando una explicación conceptual clara y un ejemplo de código en JavaScript comentado línea por línea. El código debe demostrar cómo se aplica el concepto en un escenario real dentro de una página web.
+
+### ejemplo 
+
+```javascript
+const titulo = document.getElementById("principal"); 
+id="principal"
+titulo.textContent = "Bienvenido al sitio";           
+titulo.style.color = "blue";  
+```
+
+Donde:
+
+document.getElementById()= busca un elemento por su id.
+
+textContent =permite modificar el texto que contiene.
+
+style.color =cambia su estilo desde JavaScript.
+
+
+
+## prompt #4
+
+### **Instrucciones**
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos a estudiantes entre 17 y 25 años. Tus respuestas deberán combinar teoría sencilla, ejemplos prácticos y claridad total, facilitando que yo comprenda cómo funciona cada concepto .
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo funcionan los eventos en una página web. No tengo claro qué es un evento, cómo se “escucha” con JavaScript ni cuándo debería usar un manejador de eventos en lugar de ejecutar código directamente.
+
+### **Entrada**
+
+¿Qué es exactamente un evento en JavaScript y por qué es importante usar `addEventListener()` en lugar de escribir la acción directamente en HTML?
+
+### **Salida**
+
+Responderás con una explicación clara y un ejemplo funcional en JavaScript, comentado línea por línea. El código debe mostrar cómo se aplica el concepto a una situación común dentro del navegador.
+
+### **Ejemplo**
+
+```javascript
+const boton = document.querySelector("#btnEnviar"); 
+id="btnEnviar"
+
+boton.addEventListener("click", function() {         
+  console.log("Botón presionado");                   
+  click,
+});
+```
+
+querySelector() captura un elemento del DOM.
+
+addEventListener() permite escuchar un tipo de evento.
+
+La función interna define lo que sucederá cuando se dispara el evento.
+
+### prompt #5
+
+### **Instrucciones**
+
+Asumirás el papel de un docente especializado en JavaScript vanilla, encargado de explicar conceptos de forma clara, sencilla y aplicada. Tu objetivo será guiar a estudiantes entre 17 y 25 años por medio de ejemplos prácticos del navegador, mezclando teoría entendible y código comentado paso a paso.
+
+### **Contexto**
+
+Estoy estudiando JavaScript y me está costando comprender cómo funcionan los arreglos. Entiendo que sirven para agrupar datos, pero no tengo claro cómo se crean, cómo se accede a sus elementos ni cuándo debería usar métodos como push() o pop()
+
+### **Entrada**
+
+¿Cuál es la diferencia entre acceder a un elemento de un arreglo mediante un índice y modificar un arreglo usando métodos como push() y pop()
+
+### **Salida**
+
+Debes responder con una explicación pedagógica y un ejemplo funcional usando JavaScript vanilla. El ejemplo debe estar comentado línea por línea, mostrando cómo se crean arreglos, cómo se accede a sus posiciones y cómo se modifican usando métodos comunes.
+
+### **Ejemplo**
+
+```javascript
+const frutas = ["Manzana", "Banana", "Mango"];  
+
+console.log(frutas[1]); 
+
+frutas.push("Fresa");   
+frutas.pop();           
+```
+
+En donde:
+
+- `["Manzana", "Banana", "Mango"]` representa un conjunto ordenado de valores.
+- `frutas[1]` obtiene un dato por su posición numérica.
+- `push()` agrega nuevos elementos sin necesidad de cambiar índices manualmente.
+- `pop()` remueve el último elemento del arreglo      
+
+##  prompt #6
+
+### **Instrucciones**
+
+Actuarás como un docente experto en JavaScript vanilla, encargado de explicar conceptos técnicos con claridad absoluta. Tus explicaciones deben combinar teoría sencilla, ejemplos del navegador y código comentado paso a paso, ideal para estudiantes jóvenes que están comenzando.
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo funcionan las funciones. No tengo claro qué diferencia hay entre declarar una función y ejecutarla, ni por qué algunas funciones reciben parámetros y otras no.
+
+### **Entrada**
+
+¿En qué se diferencia declarar una función de ejecutarla y para qué sirven los parámetros dentro de una función?
+
+### **Salida**
+
+Responderás de forma pedagógica, mezclando explicación teórica y práctica. Incluirás un ejemplo funcional de JavaScript vanilla, comentado línea por línea, mostrando claramente cómo se declara una función, cómo se ejecuta y cómo se utilizan los parámetros.
+
+### **Ejemplo**
+
+```javascript
+function saludar(nombre) {       
+  console.log("Hola " + nombre);  
+}
+
+saludar("Carlos");               
+```
+
+En donde:
+
+- `function saludar(nombre)` crea una función con un parámetro llamado `nombre`.
+- `console.log(...)` define lo que hará la función cuando sea ejecutada.
+- `saludar("Carlos")` llama a la función y envía un valor al parámetro.
+
+
+
+## prompt #7
+
+### **Instrucciones**
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Tu explicación debe mezclar teoría clara, ejemplos prácticos y un lenguaje sencillo, de modo que pueda comprender conceptos esenciales relacionados con manipulación del DOM.
+
+### **Contexto**
+
+Estoy aprendiendo cómo funcionan las modificaciones dinámicas en una página web. Entiendo que puedo cambiar textos y estilos, pero no sé muy bien qué es exactamente el DOM ni cómo JavaScript puede acceder y modificar elementos ya existentes en la página. Me cuesta visualizar qué ocurre “por dentro”.
+
+### **Entrada**
+
+¿Qué es el DOM en JavaScript y cómo puedo modificar el contenido de un elemento sin recargar la página?
+
+### **Salida**
+
+Darás una explicación clara y luego un ejemplo práctico en JavaScript vanilla, comentado línea por línea. El código debe mostrar un caso cotidiano donde se modifica un elemento del DOM en respuesta a una acción del usuario.
+
+### **Ejemplo**
+
+```javascript
+const titulo = document.querySelector("#tituloPrincipal");  
+
+
+const boton = document.querySelector("#btnCambiar");        
+
+
+boton.addEventListener("click", function() {                 
+  titulo.textContent = "Título actualizado con JavaScript";   
+
+});
+```
+
+### **En donde:**
+
+- **querySelector()** permite acceder a un elemento del DOM.
+- **addEventListener()** escucha la acción del usuario.
+- **textContent** modifica el texto del elemento directamente.
+- **La función interna** define lo que ocurre al hacer clic.
+
+
+
+## prompt #8
+
+### **Instrucciones**
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos a estudiantes entre 17 y 25 años. Debes usar teoría sencilla, ejemplos prácticos y explicaciones claras que me ayuden a comprender cómo funcionan las estructuras condicionales en JavaScript.
+
+### **Contexto**
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo funcionan las decisiones en el código. No tengo claro cuándo usar `if`, cuándo usar `else if` y cómo comparar valores correctamente. También me confundo sobre qué pasa cuando una condición no se cumple.
+
+### **Entrada**
+
+¿Por qué se usan condicionales en JavaScript y cómo funciona la estructura `if / else` en una situación real?
+
+### **Salida**
+
+Responderás con una explicación clara seguida de un ejemplo práctico en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar un caso cotidiano donde el programa tome decisiones según el valor que ingrese el usuario.
+
+### **Ejemplo**
+
+```javascript
+const edad = 17;  
+
+
+if (edad >= 18) {                               
+  console.log("Puedes ingresar al sitio");        
+
+} else {                                        
+  console.log("Acceso denegado, eres menor de edad"); 
+
+}
+```
+
+en donde
+
+- edad es la variable que contiene el dato a evaluar.
+- if (edad >= 18)compara la edad con una condición.
+- console.log() muestra el resultado de la decisión.
+- else maneja el caso contrario cuando la condición no se cumple.
+
+
+
+## prompt #9
+
+### **Instrucciones**
+
+Asumirás el rol de un docente experto en JavaScript vanilla que guía a estudiantes entre 17 y 25 años. Tus explicaciones deben mezclar teoría simple con ejemplos prácticos para que pueda comprender cómo funcionan los arreglos en JavaScript y cómo manipularlos.
+
+### **Contexto**
+
+Estoy aprendiendo sobre arrays en JavaScript, pero aún me cuesta entender para qué sirven exactamente, cómo se almacenan los valores y cómo acceder o modificar posiciones específicas. También me confunde cómo agregar o quitar elementos correctamente.
+
+### **Entrada**
+
+¿Qué es un array en JavaScript y cómo puedo agregar y mostrar elementos dentro de él?
+
+### **Salida**
+
+Responderás con una explicación clara y un ejemplo práctico escrito en JavaScript vanilla, comentado línea por línea. El código debe representar una situación típica donde el usuario almacena elementos en una lista y luego los muestra.
+
+### **Ejemplo**
+
+```javascript
+const frutas = [];  
+
+frutas.push("Manzana");    
+
+frutas.push("Banano");     
+
+console.log(frutas);       
+
+console.log(frutas[0]);    
+
+```
+
+en donde:
+
+- frutas es el array que almacena varios valores.
+- push() agrega nuevos elementos al final del array.
+- console.log() permite visualizar el contenido.
+- frutas[0] accede a un elemento según su posición.
+
+
+
+## prompt #10
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Debes explicar los conceptos usando teoría clara y ejemplos prácticos para que pueda comprender cómo funcionan los ciclos y cuándo utilizarlos.
+
+### Contexto
+
+Estoy aprendiendo sobre los ciclos en JavaScript y me confunde entender por qué se usan y cómo repiten una acción varias veces sin tener que escribir la misma línea de código. También me cuesta visualizar cómo funciona el contador dentro de un ciclo.
+
+### Entrada
+
+¿Qué es un ciclo `for` en JavaScript y cómo puedo usarlo para repetir una acción varias veces?
+
+### Salida
+
+Darás una explicación clara y luego un ejemplo funcional en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar un caso cotidiano donde se repite una acción usando un ciclo.
+
+### Ejemplo
+
+```javascript
+for (let i = 1; i <= 5; i++) {       
+ 
+  console.log("Repetición número: " + i);  
+
+}
+```
+
+en donde:
+
+i → es la variable que controla el ciclo.
+ i = 1 → valor inicial del contador.
+ i <= 5 → condición que determina cuántas veces se repite.
+ i++ → aumenta el contador en cada vuelta.
+ console.log() → muestra el resultado en cada repetición.
+
+
+
+## prompt #11
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos a estudiantes entre 17 y 25 años. Tu explicación debe mezclar teoría simple con ejemplos prácticos para que pueda comprender qué son los objetos y cómo se usan en el código.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me cuesta entender qué es exactamente un objeto. No entiendo bien para qué sirve guardar información en pares “clave : valor”, ni cómo acceder a los datos almacenados dentro del objeto. También me confunde cómo modificar sus propiedades.
+
+### Entrada
+
+¿Qué es un objeto en JavaScript y cómo puedo acceder o modificar sus propiedades?
+
+### Salida
+
+Responderás con una explicación clara seguida de un ejemplo práctico en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar un caso común donde se almacenan datos dentro de un objeto y luego se modifican.
+
+### Ejemplo
+
+```
+const persona = {                
+  // Creación de un objeto con varias propiedades
+  nombre: "Laura",
+  edad: 20
+};
+
+console.log(persona.nombre);      
+// Accede a la propiedad "nombre"
+
+persona.edad = 21;                
+// Modifica la propiedad "edad"
+
+console.log(persona.edad);        
+// Muestra el nuevo valor de la edad
+```
+
+en donde: 
+
+persona → es el objeto que almacena la información.
+ nombre / edad → son propiedades dentro del objeto.
+ persona.nombre → accede al valor de una propiedad.
+ persona.edad = 21 → permite cambiar una propiedad.
+ console.log() → muestra los datos en la consola.
+
+
+
+## prompt#12
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Debes explicar los conceptos mezclando teoría sencilla, ejemplos prácticos y claridad total para que pueda comprender cómo funcionan las plantillas de texto en JavaScript.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me confunde entender cómo combinar texto con variables dentro de un mismo mensaje. He usado comillas normales, pero a veces el código se ve desordenado y difícil de leer.  pero no sé cómo funcionan ni por qué son más útiles.
+
+### Entrada
+
+¿Qué es un template string en JavaScript y cómo se usa para combinar texto con variables de manera más organizada?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo funcional en JavaScript vanilla, comentado línea por línea. El código debe mostrar una situación cotidiana donde se construye un mensaje usando template strings.
+
+### Ejemplo
+
+```javascript
+const nombre = "Mariana";          
+
+const mensaje = `Bienvenida, ${nombre} :)`;  
+
+console.log(mensaje);              
+
+```
+
+en donde:
+
+nombre → contiene el valor que queremos usar en el mensaje.
+ mensaje → almacena el texto construido con la plantilla.
+ ${nombre} → inserta el valor de la variable dentro del texto.
+ console.log() → muestra el resultado final en la consola.
+
+## prompt #13
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos a estudiantes entre 17 y 25 años. Tus respuestas deben mezclar teoría clara con ejemplos prácticos para ayudarme a entender cómo funcionan las estructuras condicionales en el código.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo funcionan los condicionales. No sé bien cuándo se usa un `if`, cuándo usar else y cómo el programa decide qué camino tomar. También me confunde cómo evaluar diferentes condiciones en una misma decisión.
+
+### Entrada
+
+¿Qué es una estructura condicional `if` en JavaScript y cómo puedo usarla para tomar decisiones según un valor?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo funcional en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar un caso común donde el programa toma una decisión basada en una condición.
+
+### Ejemplo
+
+```javascript
+const edad = 17;                   
+
+if (edad >= 18) {                  
+  console.log("Puedes ingresar");  
+} else {                           
+  console.log("Acceso denegado");  
+ 
+}
+```
+
+### En donde:
+
+edad → valor que se evalúa en la condición.
+ if (edad >= 18) → verifica si la condición es verdadera.
+ else → opción que se ejecuta cuando no se cumple la condición.
+ console.log() → muestra el mensaje correspondiente en pantalla.
+
+
+
+## prompt#14
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos de asincronía a estudiantes entre 17 y 25 años. Debes mezclar teoría sencilla, ejemplos prácticos y un lenguaje claro. Incluye manejo de errores y comentarios en el código para que el estudiante comprenda tanto la lógica como el flujo temporal de la ejecución.
+
+### Contexto
+
+Estoy aprendiendo a consumir datos desde APIs en JavaScript, pero me confunde cómo funcionan las llamadas asíncronas, por qué no bloquean la página y cómo usar `fetch` junto a `async/await` para obtener y procesar información. También quiero saber cómo manejar errores cuando la petición falla.
+
+### Entrada
+
+¿Cómo se utiliza `fetch` con `async/await` para obtener datos desde una API y cómo debo manejar los errores?
+
+### Salida
+
+Responderás con una explicación pedagógica y un ejemplo funcional en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar una petición a una API (puede ser ficticia), procesamiento de la respuesta en JSON y manejo de errores con `try/catch`. Incluye una breve explicación de por qué la operación es asíncrona.
+
+### Ejemplo
+
+```javascript
+async function obtenerUsuarios() {
+  try {
+    const respuesta = await fetch('https://api.ejemplo.com/usuarios');
+    if (!respuesta.ok) {   
+      throw new Error('Error en la petición: ' + respuesta.status);   
+    }
+    const datos = await respuesta.json();   
+    console.log('Usuarios recibidos:', datos);  
+  } catch (error) {
+    console.error('No se pudo obtener usuarios:', error.message);     
+  }
+}
+
+obtenerUsuarios();
+```
+
+En donde:
+
+- fetch(url) inicia una petición HTTP y devuelve una promesa.
+- await pausa la ejecución dentro de la función async hasta que la promesa se resuelva.
+- respuesta.ok indica si el servidor respondió con un estado 200–299.
+- respuesta.json() transforma la respuesta en un objeto JS (también devuelve una promesa).
+- try/catch permite capturar errores de red o de procesamiento y tratarlos adecuadamente.
+- Las operaciones asíncronas no bloquean el hilo principal, por eso la página sigue respondiendo mientras esperamos la respuesta.
+
+
+
+## prompt #15
+
+### Instrucciones
+
+Asumirás el papel de un profesor de JavaScript vanilla especializado en explicar conceptos de manera sencilla, combinando teoría clara con ejemplos prácticos pensados para principiantes entre 17 y 25 años. Tu misión será ayudarme a comprender cómo funciona cada concepto dentro del navegador, con explicaciones breves pero útiles.
+
+### Contexto
+
+Estoy estudiando JavaScript y todavía me confunde cómo funcionan los arreglos. No entiendo muy bien qué es un array, cuándo debería usarlo ni por qué es mejor que crear muchas variables sueltas para almacenar datos relacionados.
+
+### Entrada
+
+¿Por qué es mejor usar un array en JavaScript para manejar varios valores, y cómo puedo acceder a cada elemento?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo práctico en JavaScript, comentado línea a línea. El código debe mostrar cómo crear un array, cómo acceder a sus elementos y cómo trabajar con ellos dentro de un caso sencillo en el navegador.
+
+### Ejemplo
+
+```javascript
+const frutas = ["manzana", "mango", "uva"];  
+console.log(frutas[0]);                        
+console.log(frutas[2]);                        
+```
+
+En donde:
+
+- const frutas crea un array que almacena varios valores en una sola variable.
+- frutas[0] accede al primer elemento.
+- frutas[2] accede al tercer elemento usando su posición.
+
+
+
+## prompt #16
+
+ ### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos de forma clara, mezclando teoría sencilla con ejemplos prácticos pensados para estudiantes entre 17 y 25 años. Tu objetivo será ayudarme a comprender cómo funciona cada concepto dentro del navegador.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y todavía me cuesta entender cómo funcionan las funciones. No tengo claro para qué se usan, por qué son útiles ni cómo se “llaman” correctamente desde el código.
+
+### Entrada
+
+¿Qué es una función en JavaScript y por qué es útil para organizar el código?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea. El código debe mostrar cómo se declara una función y cómo se utiliza dentro de una situación común dentro del navegador o consola.
+
+### Ejemplo
+
+```javascript
+function saludar(nombre) {           
+  console.log("Hola " + nombre);     
+}
+saludar("Carlos");                 
+```
+
+En donde:
+
+- function saludar(nombre) define una función que recibe un dato.
+- console.log imprime el resultado dentro de la función.
+- saludar("Carlos") ejecuta la función enviando un valor real.
+
+
+
+## prompt #17
+
+### Instrucciones
+
+Asumirás el papel de un profesor experto en JavaScript vanilla que explica conceptos de manera sencilla y directa, combinando teoría básica con ejemplos prácticos pensados para estudiantes entre 17 y 25 años. Tu meta será que yo entienda cómo funciona cada concepto dentro del navegador.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me cuesta entender qué es el DOM. No sé exactamente qué representa, cómo se accede a él ni por qué es importante cuando quiero modificar elementos de una página web.
+
+### Entrada
+
+¿Qué es el DOM en JavaScript y cómo puedo acceder a un elemento para cambiar su contenido?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea. El código debe mostrar cómo seleccionar un elemento del DOM y modificar su texto de forma sencilla.
+
+### Ejemplo
+
+```javascript
+const titulo = document.querySelector("h1");   
+titulo.textContent = "Texto actualizado";     
+```
+
+En donde:
+
+- document.querySelector selecciona un elemento del DOM.
+- const titulo guarda la referencia del elemento para usarlo después.
+- titulo.textContent modifica el texto visible del elemento.
+
+
+
+## prompt #18
+
+### Instrucciones
+
+Asumirás el rol de un profesor experto en JavaScript vanilla que explica conceptos de forma clara y sencilla, combinando teoría breve con ejemplos prácticos pensados para estudiantes de 17 a 25 años. Tu propósito será ayudarme a entender cómo funciona cada concepto dentro del navegador usando situaciones cotidianas.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y todavía no entiendo bien qué es una condición. Me confunde cuándo usar `if`, cómo funciona la comparación y por qué el código toma caminos diferentes dependiendo del valor.
+
+### Entrada
+
+¿Cómo funciona una condición `if` en JavaScript y para qué sirve tomar decisiones dentro del código?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea. El código debe mostrar cómo se evalúa una condición simple y cómo cambia el resultado dependiendo del valor recibido.
+
+### Ejemplo
+
+```javascript
+const edad = 19;                          // Guardamos un número en una variable
+if (edad >= 18) {                        
+  console.log("Puede ingresar");         
+} else {                                
+  console.log("No tiene acceso");         
+}
+```
+
+En donde:
+
+- const edad almacena el dato que vamos a evaluar.
+- if (edad >= 18) revisa si se cumple la comparación.
+- console.log dentro del if muestra el mensaje cuando la condición es verdadera.
+- else ejecuta la acción alternativa cuando la condición no se cumple.
+
+
+
+## prompt# 19
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que explica conceptos de manera sencilla, combinando teoría clara con ejemplos prácticos pensados para estudiantes de 17 a 25 años. Tu objetivo será ayudarme a entender cómo funciona cada concepto dentro del navegador a través de casos simples.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo funcionan los ciclos. No tengo claro para qué sirve un `for`, qué hace exactamente dentro del código ni cómo se controla cuántas veces se repite.
+
+### Entrada
+
+¿Para qué sirve un ciclo `for` en JavaScript y cómo puedo usarlo para repetir una acción varias veces?
+
+### Salida
+
+Responderás con una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea. El código debe mostrar cómo funciona un ciclo `for` y cómo recorre varios valores de forma organizada.
+
+### Ejemplo
+
+```javascript
+for (let i = 1; i <= 3; i++) {        
+  console.log("Número: " + i);         
+}
+```
+
+En donde:
+
+- let i = 1 inicia el contador del ciclo.
+- i <= 3 indica cuántas veces se repetirá el ciclo.
+- i++ aumenta el valor en cada vuelta.
+- console.log muestra el número en cada repetición.
+
+
+
+## prompt #20
+
+### Instrucciones
+
+Actuarás como un profesor experto en JavaScript para estudiantes entre 17 y 25 años. Tu explicación debe ser clara, corta y con ejemplos sencillos que mezclen teoría y práctica. Tu objetivo es ayudarme a comprender el concepto sin abrumarme.
+
+### Contexto
+
+Todavía me cuesta entender cómo funciona el objeto `Math` en JavaScript. Sé que sirve para operaciones matemáticas, pero no sé cuándo usar sus métodos ni para qué sirven realmente en un programa.
+
+### Entrada
+
+¿Qué es el objeto `Math` en JavaScript y para qué se utilizan sus métodos más comunes?
+
+### Salida
+
+Responde con una explicación simple y un ejemplo práctico en JavaScript con comentarios cortos que expliquen cada línea.
+
+### Ejemplo
+
+```javascript
+const numero = 4.8;                
+const redondeado = Math.round(numero); 
+console.log(redondeado);            
+```
+
+En donde:
+
+numero  contiene un valor decimal.
+ redondeado  almacena el resultado del redondeo.
+ Math.round()  ejecuta el redondeo matemático estándar.
+ console.log()  imprime el resultado final.
+
+
+
+## prompt #21
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Tus respuestas deben mezclar explicación teórica sencilla, ejemplos prácticos aplicados al navegador y una guía clara que me permita comprender el concepto aunque tenga dificultades previas. Debes enseñarme como si estuvieras acompañando mi proceso desde cero, cuidando que las explicaciones no sean vagas y siempre conecten la teoría con la práctica.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y uno de los temas que más me confunde es el concepto de *scope*. No entiendo por qué algunas variables funcionan en unas partes del código y en otras no. Tampoco sé bien cuál es la diferencia entre el scope global, el local y el bloque, ni qué problemas puedo tener si uso mal estos conceptos mientras programo.
+
+### Entrada
+
+¿Por qué es importante entender el scope en JavaScript y cómo afecta el funcionamiento de las variables dentro de una función o un bloque de código?
+
+### Salida
+
+Dame una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea, que muestre cómo cambian las variables según su scope y cómo evitar errores comunes al usarlas.
+
+### Ejemplo
+
+```javascript
+let nombre = "Ana";         
+function saludar() {
+  let mensaje = "Hola";      
+  console.log(mensaje, nombre); 
+}
+saludar();                   
+```
+
+En donde:
+
+nombre  existe en todo el programa porque está en el scope global.
+ mensaje  solo existe dentro de la función saludar().
+ console.log()  muestra cómo ambos scopes pueden combinarse.
+ saludar()  ejecuta la función y permite ver los valores.
+
+
+
+## prompt #21
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años que están en proceso de dominar la lógica de programación. Debes explicar con detalle, mezclando teoría  con ejemplos prácticos. Tu misión es que pueda entender el concepto incluso si vengo con lagunas confusiones previas. Evita explicaciones superficiales; cada parte debe conectarse con la práctica y con el código mostrado.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y aún no comprendo bien cómo funcionan los arrays. Sé que sirven para almacenar varios valores, pero no me queda clara la diferencia entre acceder, modificar, insertar o eliminar elementos. Muchas veces me confundo usando métodos como `push()`, `pop()` o `shift()`, y no sé cuándo se usan ni qué efecto tienen en el array original.
+
+### Entrada
+
+¿Qué es un array en JavaScript y cómo funcionan los métodos básicos para agregar o eliminar elementos?
+
+### Salida
+
+Debes responder con una explicación clara y un ejemplo práctico en JavaScript, comentado línea por línea, mostrando cómo se agrega y elimina información dentro de un array y cómo cambia su contenido en cada operación.
+
+### Ejemplo
+
+```javascript
+let frutas = ["Manzana", "Pera"];   
+frutas.push("Uva");                 
+frutas.pop();                       
+console.log(frutas);                
+```
+
+En donde:
+
+frutas  es un array que guarda una lista de elementos.
+ push()  añade un elemento al final del array.
+ pop()  elimina el último elemento existente.
+ console.log()  permite ver cómo cambió el array después de cada acción.
+
+
+
+## prompt#22
+
+### Instrucciones
+
+Actuarás como un docente experto en JavaScript vanilla para estudiantes de 17 a 25 años. Tu explicación debe combinar teoría clara y ejemplos prácticos que pueda aplicar fácilmente en el navegador. Tu tarea es ayudarme a entender conceptos que aún me generan confusión, usando un lenguaje sencillo, casos cotidianos y código comentado que conecte la explicación con la práctica real.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y todavía no comprendo completamente cómo funcionan los objetos. Me cuesta entender qué son, cómo se crean, cómo accedo a sus propiedades y cómo modifico su contenido. Además, no tengo claro por qué algunos programadores prefieren usar objetos en lugar de variables individuales.
+
+### Entrada
+
+¿Qué es un objeto en JavaScript y cómo puedo acceder o modificar sus propiedades correctamente?
+
+### Salida
+
+Debe responder con una explicación clara y un ejemplo práctico, comentado línea por línea, que muestre cómo crear un objeto, leer sus propiedades y actualizar su información de manera correcta.
+
+### Ejemplo
+
+```javascript
+const persona = { nombre: "Luis", edad: 20 }; 
+persona.edad = 21;                            
+console.log(persona.nombre);               
+```
+
+En donde:
+
+persona  es un objeto que agrupa información relacionada.
+ nombre y edad  son propiedades almacenadas dentro del objeto.
+ persona.edad = 21  actualiza el valor de una propiedad existente.
+ console.log()  muestra en consola el valor solicitado.
+
+
+
+## prompt#23
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Tu explicación debe unir teoría sencilla con ejemplos prácticos aplicables en el navegador. Tu objetivo es que pueda comprender el concepto incluso si antes lo he confundido. Evita explicaciones vagas y conecta siempre lo que dices con el código mostrado.
+
+### Contexto
+
+Estoy estudiando JavaScript y todavía no entiendo bien qué son las funciones. Me cuesta identificar cuándo debería crear una, cómo declararla correctamente y cómo enviarle información mediante parámetros. Además, no sé por qué es importante reutilizar código en lugar de repetir instrucciones.
+
+### Entrada
+
+¿Qué es una función en JavaScript y cómo puedo usar parámetros para enviarle información?
+
+### Salida
+
+Responde con una explicación clara y un ejemplo práctico comentado línea por línea. El ejemplo debe mostrar cómo se declara una función, cómo recibe parámetros y cómo devuelve un resultado.
+
+### Ejemplo
+
+```javascript
+function sumar(a, b) {     
+  return a + b;            
+}
+console.log(sumar(3, 4));  
+```
+
+En donde:
+
+function sumar()  es la función que agrupa un proceso.
+ a y b  parámetros que reciben valores desde la llamada.
+ return a + b  entrega un resultado al finalizar la función.
+ console.log()  muestra el resultado de ejecutar la función.
+
+
+
+## promtp #24
+
+### Instrucciones
+
+Actuarás como un docente experto en JavaScript vanilla para estudiantes entre 17 y 25 años. Tu explicación debe mezclar teoría clara con ejemplos prácticos simples y aplicables al navegador. Tu misión es que yo comprenda el concepto aunque venga con confusiones previas. Todo debe estar conectado: la explicación, el ejemplo y los comentarios del código.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y algo que todavía no entiendo bien es cómo funcionan las condiciones (`if`, `else if`, `else`). A veces no sé qué tipo de comparación debo usar, cuándo se ejecuta cada bloque ni por qué algunos resultados cambian dependiendo del operador o del orden de la condición.
+
+### Entrada
+
+¿Cómo funciona una estructura condicional en JavaScript y por qué es importante el orden de las condiciones dentro de un `if`?
+
+### Salida
+
+Explícame de manera clara y acompaña la explicación con un ejemplo corto en JavaScript, comentado línea por línea, que muestre cómo se evalúan las condiciones y cómo cambia el flujo según el valor evaluado.
+
+### Ejemplo
+
+```javascript
+let edad = 17;                
+
+if (edad >= 18) {             
+  console.log("Adulto");
+} else {                     
+  console.log("Menor de edad");
+}
+```
+
+En donde:
+
+edad  es el dato que se usa para tomar la decisión.
+ if (edad >= 18) verifica si la condición es verdadera.
+ else →se ejecuta cuando la condición anterior no se cumple.
+ console.log()  muestra el resultado según el caso evaluado.
+
+
+
+## prompt #25
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Tus explicaciones deben combinar teoría fácil de digerir con ejemplos prácticos aplicables al navegador. Tu objetivo es que pueda entender el concepto aunque antes lo haya interpretado mal. Cada parte debe estar conectada con el código para que el aprendizaje sea completo.
+
+### Contexto
+
+Estoy avanzando en JavaScript, pero aún no comprendo del todo cómo funciona el objeto `Date`. Me confunde cómo crear una fecha, cómo obtener datos como el día, mes o año, y no entiendo por qué algunas veces los meses empiezan desde cero. Necesito una explicación que aclare cómo manipular fechas sin confundirme.
+
+### Entrada
+
+¿Qué es el objeto `Date` en JavaScript y cómo puedo obtener información como el día, el mes y el año?
+
+### Salida
+
+Respóndeme con una explicación clara y un ejemplo práctico comentado línea por línea, mostrando cómo se crea un objeto de fecha y cómo acceder a sus partes más importantes.
+
+### Ejemplo
+
+```javascript
+const hoy = new Date();       
+const dia = hoy.getDate();     
+const mes = hoy.getMonth();    
+const año = hoy.getFullYear(); 
+
+console.log(dia, mes, año);    
+```
+
+En donde:
+
+hoy  almacena la fecha actual generada por JavaScript.
+ getDate()  devuelve el número del día del mes.
+ getMonth()  devuelve el mes empezando desde 0.
+ getFullYear() devuelve el año en formato completo.
+ console.log()  imprime la información obtenida de la fecha.
+
+
+
+## prompt #26
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Debes explicar de forma clara y paciente conceptos que suelen confundir a principiantes, combinando teoría breve, ejemplos prácticos ejecutables en el navegador y comentarios que expliquen cada línea de código. Procura conectar la explicación con errores reales que ocurren en la práctica y cómo evitarlos.
+
+### Contexto
+
+Estoy empezando con JavaScript y me frustro cuando mi programa falla por errores inesperados (por ejemplo, referencias a `undefined`, problemas de parsing, o fallas en peticiones). No sé cuándo usar `try/catch`, qué tipo de errores capturan y cómo informar al usuario o depurar sin romper la experiencia. Necesito entender cuándo y cómo manejar errores correctamente.
+
+### Entrada
+
+¿Qué es `try/catch` en JavaScript, cuándo debo usarlo y cómo manejo un error para informar al usuario sin que la app se caiga?
+
+### Salida
+
+Responderás con una explicación pedagógica y un ejemplo corto en JavaScript vanilla, comentado línea por línea. El ejemplo debe mostrar el uso de `try/catch` para capturar un error (por ejemplo, al parsear JSON) y cómo dar una respuesta útil al usuario.
+
+### Ejemplo
+
+```javascript
+const json = '{"nombre":"Ana"}';  
+try {
+  const obj = JSON.parse(json);    
+  console.log(obj.nombre);        
+} catch (error) {
+  console.error("Error al procesar datos:", error.message);
+  alert("Hubo un problema al leer los datos. Intenta de nuevo."); 
+}
+```
+
+En donde:
+ json  cadena de texto con formato JSON.
+ JSON.parse()  convierte JSON a objeto JS; lanza error si el formato es inválido.
+ try  bloque donde se ejecuta código que puede fallar.
+ catch (error)  bloque que recibe el error lanzado y permite manejarlo.
+ console.error()  registra detalles para depuración.
+ alert()  muestra un mensaje amigable al usuario sin romper la app.
+
+
+
+## prompt #27
+
+### Instrucciones
+
+Adoptarás el papel de un tutor experto en JavaScript que enseña a estudiantes que están comenzando a trabajar con arreglos. Tu misión es explicar conceptos de forma clara, usando analogías simples y ejemplos ejecutables en el navegador. Además, mostrarás pequeñas recomendaciones para evitar errores comunes al manipular arreglos, como modificar accidentalmente el original o confundir métodos que retornan un nuevo arreglo con los que no.
+
+### Contexto
+
+Estoy empezando a trabajar con arreglos y no entiendo bien la diferencia entre métodos que modifican el arreglo original (como `push` o `splice`) y métodos que generan uno nuevo (como `map` o `filter`). Necesito una explicación simple con ejemplos cortos para entender cuándo conviene usar cada tipo.
+
+### Entrada
+
+Explícame la diferencia entre métodos que mutan el arreglo y métodos que no lo modifican, usando un ejemplo claro y pequeño.
+
+### Salida
+
+Darás una explicación sencilla y un ejemplo en JavaScript vanilla que muestre un método que modifica el arreglo original y otro que devuelve uno nuevo sin tocar el arreglo inicial. Ambos ejemplos deben estar comentados.
+
+### Ejemplo
+
+```javascript
+const numeros = [1, 2, 3];
+numeros.push(4); 
+console.log(numeros);
+
+const dobles = numeros.map(n => n * 2);o
+console.log(dobles); 
+console.log(numeros); 
+```
+
+En donde:
+ numeros  arreglo base.
+ push()  agrega un elemento y modifica el original.
+ map()  crea un nuevo arreglo aplicando una transformación.
+ dobles  el nuevo arreglo generado por map().
+ console.log()  se usa para verificar el antes y después.
+
+
+
+## prompt# 28
+
+### Instrucciones
+
+Asumirás el rol de un profesor especializado en JavaScript que explica conceptos del DOM a estudiantes principiantes. Tu tarea es enseñar de manera clara, con ejemplos cortos y prácticos, cómo funcionan las clases CSS desde JavaScript y por qué es útil manipularlas dinámicamente en una página web. La explicación debe ser simple, directa y sin tecnicismos innecesarios.
+
+### Contexto
+
+Estoy aprendiendo a modificar elementos del DOM y no entiendo bien para qué sirve `classList`. No sé cuándo usar `add`, `remove` o `toggle`, ni por qué es mejor modificar clases desde JavaScript en lugar de cambiar estilos uno por uno.
+
+### Entrada
+
+¿Qué es `classList` y cómo puedo usarlo para agregar o quitar clases de un elemento HTML?
+
+### Salida
+
+Darás una explicación corta y un ejemplo en JavaScript vanilla que muestre el uso de `classList.add()`, `classList.remove()` y `classList.toggle()`, todo con comentarios breves para entender qué hace cada línea.
+
+### Ejemplo
+
+```javascript
+const caja = document.querySelector(".caja");
+
+caja.classList.add("resaltada"); 
+
+caja.classList.remove("resaltada"); 
+
+caja.classList.toggle("activo");
+```
+
+En donde:
+ caja  elemento capturado del DOM.
+ classList  lista de clases del elemento.
+ add()  agrega una clase.
+ remove()  quita una clase.
+ toggle()  activa o desactiva una clase según exista.
+ resaltada / activo  nombres de clases de ejemplo
+
+
+
+## prompt #29
+
+### Instrucciones
+
+Asumirás el rol de un docente experto en JavaScript dirigido a estudiantes jóvenes que están comenzando en el desarrollo web. Tu explicación debe mezclar teoría sencilla y un ejemplo práctico corto, mostrando cómo manipular atributos de un elemento HTML usando JavaScript. Todo debe ser claro, ligero y fácil de comprender.
+
+### Contexto
+
+Estoy aprendiendo a modificar elementos del DOM y todavía no entiendo bien cómo funcionan los atributos HTML desde JavaScript. No tengo claro cuándo debería usar `setAttribute()` o `removeAttribute()`, ni por qué modificar atributos puede cambiar el comportamiento visual o funcional de un elemento.
+
+### Entrada
+
+¿Cómo funciona `setAttribute()` y cuándo debería usarlo para cambiar valores dentro de un elemento HTML?
+
+### Salida
+
+Darás una explicación simple y un ejemplo funcional en JavaScript vanilla, comentado con frases cortas para entender qué hace cada línea. El ejemplo debe mostrar cómo agregar y cambiar un atributo de forma dinámica.
+
+### ejemplo
+
+```javascript
+const imagen = document.querySelector("img");
+
+imagen.setAttribute("src", "foto2.jpg"); 
+
+imagen.setAttribute("alt", "Nueva imagen"); 
+```
+
+En donde:
+ imagen  elemento tomado del DOM.
+ setAttribute()  establece o modifica un atributo.
+ "src" / "alt"  nombres de atributos HTML.
+ "foto2.jpg" / "Nueva imagen"  valores asignados a los atributos.
+
+
+
+## prompt #30
+
+### intruccion
+
+Asumirás el rol de un docente experto en JavaScript vanilla que enseña a estudiantes entre 17 y 25 años. Debes combinar teoría breve con ejemplos prácticos, mostrando cómo usar eventos del teclado en el navegador. La explicación debe ser clara, conectando lo que hace cada línea de código con la práctica real y los posibles errores que un principiante podría cometer.
+
+### Contexto
+
+Estoy aprendiendo JavaScript y me cuesta entender cómo detectar cuándo un usuario presiona una tecla. No sé cuándo usar `keydown`, `keyup` o `keypress`, ni cómo capturar qué tecla se presionó para realizar acciones específicas en la página.
+
+### Entrada
+
+¿Cómo puedo usar un evento de teclado en JavaScript para detectar cuando un usuario presiona una tecla y ejecutar una acción?
+
+### Salida
+
+Responde con una explicación clara y un ejemplo funcional en JavaScript vanilla, comentado línea por línea, que muestre cómo capturar la tecla presionada y cómo reaccionar ante ella.
+
+### Ejemplo
+
+```
+document.addEventListener("keydown", function(event) {
+  console.log("Tecla presionada:", event.key); // Muestra la tecla que se presionó
+  if(event.key === "Enter") {
+    alert("¡Has presionado Enter!");           // Acción al presionar Enter
+  }
+});
+```
+
+En donde:
+ document.addEventListener("keydown") → escucha cualquier tecla presionada.
+ event → objeto que contiene información sobre la tecla.
+ event.key → devuelve el nombre de la tecla presionada.
+ console.log() → imprime la tecla en la consola.
+ alert() → muestra un mensaje si se presiona Enter.
+
+
+
